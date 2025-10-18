@@ -30,32 +30,32 @@ function Gallery () {
 const images =[
 {
   id: 1,
-  url:"/Images/growthng.JPG",
+  url:"/images/growthng.JPG",
   caption:"Image 1"
 },
 {
   id: 2,
-  url:"/Images/hearthand.JPG",
+  url:"/images/hearthand.JPG",
   caption:"Image 2"
 },
 {
   id: 3,
-  url:"/Images/helper.JPG",
+  url:"/images/helper.JPG",
   caption:"Image 3"
 },
 {
   id: 4,
-  url:"/Images/outreach-5.JPG",
+  url:"/images/outreach-5.JPG",
   caption:"Image 4"
 },
 {
   id: 5,
-  url:"/Images/outreach-7.JPG",
+  url:"/images/outreach-7.JPG",
   caption:"Image 5"
 },
 {
   id: 6,
-  url:"/Images/outreach-8.JPG",
+  url:"/images/outreach-8.JPG",
   caption:"Image 6"
 }
 ];
@@ -79,7 +79,7 @@ const images =[
        {images.map((image) => (
         <div key={image.id} className="group relative overflow-hidden rounded-lg shadow-lg">
           <Image src={image.url} alt={image.caption} width={300} height={300}  className="object-cover transition-transform duration-300 group-hover:scale-110"/>
-          <div className="absolute bottom-0 left-0 right-0 p-4 bg-gt">
+          <div className="absolute bottom-0 left-0 right-0 p-4 bg-gradient-to-t from-black to-transparent text-white">
           <p className="text-lg font-bold mt-2">{image.caption}</p>
           </div>
         </div>

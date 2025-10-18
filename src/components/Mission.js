@@ -30,7 +30,7 @@ const handleMore = "Read More";
                </button>
                </div>
                    <div className="relative w-64 h-54 mt-2 bg-red-300">
-                    <Image src="/images/hearthand.JPG"  alt="mission image" fill style={{ objectFit: "cover"}} />
+                    <Image src="/images/heartholds.JPG"  alt="mission" fill style={{ objectFit: "cover"}} />
                    </div>
       </div> 
 

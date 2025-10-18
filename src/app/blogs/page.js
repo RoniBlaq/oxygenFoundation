@@ -37,9 +37,9 @@ function Blogs() {
 								</svg>
 								<span className="text-gray-500 text-sm">October 12, 2025</span>
 							</div>
-							<button className="bg-purple-500 hover:bg-purple-700 text-white font-bold py-2 px-4 rounded">
+							{/* <button className="bg-purple-500 hover:bg-purple-700 text-white font-bold py-2 px-4 rounded">
 								Read More
-							</button>
+							</button> */}
 						</div>
 					</div>
 					{/* <!-- Blog Post 2 -->  */}
@@ -57,7 +57,7 @@ function Blogs() {
 </svg>
  <span className="text-gray-500 text-sm">October 11, 2025</span> 
 </div>
- <button className="bg-purple-500 hover:bg-purple-700 text-white font-bold py-2 px-4 rounded">Read More</button> 
+ {/* <button className="bg-purple-500 hover:bg-purple-700 text-white font-bold py-2 px-4 rounded">Read More</button>  */}
 </div>
  </div> 
 					{/* <!-- Blog Post 3 -->  */}
@@ -91,9 +91,9 @@ function Blogs() {
 								</svg>
 								<span className="text-gray-500 text-sm">October 10, 2025</span>
 							</div>
-							<button className="bg-purple-500 hover:bg-purple-700 text-white font-bold py-2 px-4 rounded">
+							{/* <button className="bg-purple-500 hover:bg-purple-700 text-white font-bold py-2 px-4 rounded">
 								Read More
-							</button>
+							</button> */}
 						</div>
 					</div>
 				</div>
