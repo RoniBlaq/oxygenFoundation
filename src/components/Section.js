@@ -1,46 +1,54 @@
-import React, {useState, useEffect} from 'react';
-import Image from 'next/image';
-import Link from 'next/link';
+import React from "react";
 
-function section () {
+ import Link from "next/link"; 
 
-return(
-    <section id="section"
-    className="md:h-94 bg-cover bg-center" style={{
-      backgroundImage:'url(/images/heartholds.JPG)',
-    }}>
-     <div className="flex flex-col md:flex-row justify-center md:justify-between mx-auto max-w-6xl p-4 md:p-8">
-     <div className="bg-purple-500 border border-purple-50 p-5 w-full md:w-1/3  rounded-lg text-center mb-4 md:mb-0 md:mr-4">
-       <i className="bx bx-heart text-gray-400 text-3xl"></i>
-        <h3>Become a Volunteer</h3>
-        <p> Join our team of passionate individuals and make a different in lives of those in need.</p>
-        <p> As a volunteer with Oxygen Foundation, you&apos;ll have the opportunity to contribute your skills and time to help us achieve our mission.</p> 
-     </div>
-      <div className="bg-gray-300 border border-purple-50 p-5 w-full md:w-1/3 rounded-lg text-black text-center  mb-4 md:mb-0 md:mx-4">
-        <i className="bx bx-donate-heart text-purple-500 text-3xl"></i>
-        <h3>Make a Donation</h3>
-       <p>Every contribution, big or small, brings us closer to our goal.</p>
-        <p>Your support will help us in achieving the goal of empowering every child.</p>
-        <p>Every donation counts and brings us closer to creating a better world.</p> 
-     </div>
-      <div className="bg-gray-300 border border-purple-50 p-5 w-full md:w-1/3 rounded-lg text-black text-center md:ml-4">
-        <i className="bx bx-group text-purple-500 text-3xl"></i>
-        <h3>Partner with Us</h3>
-        <p>Join forces with Oxygen Foundation to amplify our mission and create lasting change.</p>
-        <p>We invite organizations and individuals to partner with us in our efforts to empower every child.</p>
-        <p>Together we can achieve greatness.</p>  
-     </div>
-     </div>
-     <div className="flex">
-      <p className="text-sm text-gray-400">you can get to us through</p>
-      <Link className=" text-purple-500 ml-2" href="/contact">Contact Us</Link>  
-     </div>
+ function Section() {
+ 
+ return ( 
 
-    </section>
+ <section id="section" className="bg-cover bg-center py-10 sm:py-8 px-4" 
+ style={{ backgroundImage: "url(/images/heartholds.JPG)" }} >
+ {/* Cards container */} 
+ <div className="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
 
-)
+ {/* Card 1 */} 
+ <div className="bg-purple-500 rounded-lg p-3 text-center text-white">
+ <i className="bx bx-heart text-2xl mb-4 sm:mb-1"></i>
 
+ <h3 className="text-base font-semibold mb-3 sm:mb-1">Become a Volunteer</h3> 
 
+ <p className="mb-2 sm:mb-4 text-xs sm:text-base leading-snug"> Join our team of passionate individuals and make a difference in the lives of those in need. </p>
 
-}
-export default section;
+ <p className="mb-2 sm:mb-4 text-xs sm:text-base leading-snug"> As a volunteer with Oxygen Foundation, you’ll contribute your skills and time to support our mission. </p>
+
+ </div>
+
+ {/* Card 2 */}
+ <div className="bg-gray-200 rounded-lg p-3 text-center text-black">
+
+ <i className="bx bx-donate-heart text-purple-500 text-2xl mb-1"></i> 
+
+ <h3 className=" text-base font-semibold mb-4 sm:mb-1">Make a Donation</h3>
+
+ <p className="mb-2 sm:mb-4 text-xs sm:text-base leading-snug"> Every contribution, big or small, brings us closer to our goal. </p>
+ <p className="mb-2 sm:mb-4 text-xs sm:text-base leading-snug"> Your support helps us empower every child. </p>
+ <p className="mb-2 sm:mb-4 text-xs sm:text-base leading-snug"> Every donation counts toward creating a better world. </p>
+ </div>
+ {/* Card 3 */}
+ <div className="bg-gray-200 rounded-md p-3 text-center text-black text-center">
+ <i className="bx bx-group text-purple-500 text-2xl mb-1"></i>
+ <h3 className=" text-base font-semibold mb-4 sm:mb-1">Partner with Us</h3>
+ <p className="mb-1 sm:mb-4 text-xs sm:text-base leading-snug"> Join forces with Oxygen Foundation to amplify our mission. </p> 
+ <p className="mb-1 sm:mb-4 text-xs sm:text-base leading-snug"> We welcome organizations and individuals to partner with us. </p>
+  <p className="mb-2 sm:mb-4 text-xs sm:text-base leading-snug"> Together, we can create lasting impact. </p>
+ </div>
+ </div>
+ {/* Contact section */} 
+ <div className="mt-4 text-center">
+ <p className="text-sm text-gray-200 inline"> You can reach out to us through </p> 
+ <Link href="/contact" className="ml-1 text-purple-300 text-xs font-medium hover:underline" > Contact Us </Link> 
+ </div>
+ </section>
+ );
+ }
+ export default Section;

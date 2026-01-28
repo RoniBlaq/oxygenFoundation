@@ -9,8 +9,8 @@ function AboutUs() {
             <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-center mb-4 text-black ">About Oxygen Foundation</h2>
             <p className="text-sm lg:text-md text-black text-center mb-5">Oxygen Foundation is a non-governmental, non-profit organization committed to building healthier, stronger, and more empowered communities. Our mission is to inform, impact, and inspire individuals—especially young people—through education, healthcare support, social empowerment, and community outreach. From rural medical interventions to awareness campaigns on hygiene, abuse prevention, and youth development, Oxygen Foundation is driven by the belief that every life deserves a chance to breathe freely, grow fully, and thrive abundantly. We collaborate with passionate volunteers, capable medical teams, and like-minded partners to deliver life-changing programs, including: Free medical outreaches (health checks, supplies, supplements, and glasses distribution) Educational and awareness campaigns on menstrual hygiene, self-esteem, and body positivity Advocacy against abuse and social injustice Grassroots empowerment projects to uplift vulnerable communities</p>
              </div>
-             <div className="grid grid-cols-1 p-4 md:grid-cols-3 gap-4"> 
-             <div className="bg-white border border-white text-gray-400 p-4 rounded-lg shadow-md"> 
+             <div className="grid grid-cols-1 p-4 md:grid-cols-3 gap-4 m-4"> 
+             <div className="bg-white border border-white text-gray-400 p-4 m-4 rounded-lg shadow-md"> 
              <div className="flex items-center mb-4"> 
                 <i className="bx bx-target text-3xl mr-2"></i> 
                 <h3 className="text-lg font-bold">Our Mission</h3> 

@@ -23,7 +23,7 @@ const Navbar = () => {
            <span>Email: Foundationoxygen36@gmail.com</span> 
             <span className="mb-3">Phone: 07067120540</span>
             </div>
-              <Link className=" bg-black hover:bg-50 text-white text-xs md:text-sm md:h-10 sm:h-8 sm:py-2 flex items-center px-4 mt-2 md:mt-0" href="/Donation">Donate Now</Link> 
+              <Link href="/donation"className=" bg-black hover:bg-50 text-white text-xs md:text-sm md:h-10 sm:h-8 sm:py-2 flex items-center px-4 mt-2 md:mt-0">Donate Now</Link> 
         </div>
         <div className="h-12 bg-white text-black p-4 flex justify-between w-full">
              <div className=" text-white font-bold cursor-pointer animate-pulse">
